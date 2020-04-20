@@ -5,3 +5,4 @@
    * Added jquery using Client-Side Library inside `wwwroot`. PANCM2 Page 316.
 - 200420
    * Started securing the Admin features and had to install `Microsoft.AspNetCore.Identity.EntityFrameworkCore version 3.1.1` to match the currently installed EntityFramewrokCore. Otherwise, it will not install and throw an error. 
+   * Stooped at page 324, AppIdentityDbContext.cs.
